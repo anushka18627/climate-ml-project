@@ -1,0 +1,1 @@
+Place your CSV files here. Expected CSV columns: month,temp_anomaly

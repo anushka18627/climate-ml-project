@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+xgboost
+tensorflow>=2.8
+jupyter
